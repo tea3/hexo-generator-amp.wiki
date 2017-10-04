@@ -1,9 +1,20 @@
 ## More Settings
 
-- To customize template
-- Options
-- Front-matter option
-- Supports external services
+
+- [To customize template](#to-customize-template)
+- [Options](#to-customize-template)
+
+    1. [Google Adsense Option](#1-google-adsense-option)
+    2. [Template Option](#2-template-option)
+    3. [Google Analytics Option](#3-google-analytics-option)
+    4. [Minify Option](#4-minify-option)
+    5. [Log & Auto Validation Log Option](#5-log--auto-validation-log-option)
+    6. [Cache Option](#6-cache-option)
+    7. [Automatically validate AMP HTML option](#7-automatically-validate-amp-html-option)
+    8. [Footer Option (authorDetail)](#8-footer-option-authordetail)
+
+- [Front-matter option](#front-matter-option)
+- [Supports external services](#supports-external-services)
 
 
 ## To customize template
@@ -257,7 +268,7 @@ This option allows you to specify which social links can be used with the sample
 
 ---
 
-### 5. Log & Auto Validation Option 
+### 5. Log & Auto Validation Log Option 
 
 | option | description |
 | :---: | :--- |
@@ -275,7 +286,7 @@ This option improves the generation speed. Old articles will not be generated AM
 
 ---
 
-### 7. Automatically validate AMP HTML option
+### 7. Automatically Validate AMP HTML option
 
 To AMP HTML validate automatically, please set true. Please see [Validate AMP HTML](https://github.com/tea3/hexo-generator-amp#4-validate-amp-html) for more detail.
 
