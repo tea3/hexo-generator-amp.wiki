@@ -73,8 +73,8 @@ generator_amp:
   placeholderImg:                                 #(optional)
     path: sample/sample-placeholder.png
 
-  cssFilePath:      sample/sample-amp.css         #(optional) Location of css file to use
-  templateFilePath: sample/sample-amp.ejs         #(optional) Location of ejs template file to use
+  cssFilePath:      sample/sample-amp.css         #(optional) Location of css or stylus or sass file to use
+  templateFilePath: sample/sample-amp.ejs         #(optional) Location of ejs or pug template file to use
   generateAmpPath: :year/:month/:day/:title/amp/  #(optional) Custom AMP HTML Path
   
   
