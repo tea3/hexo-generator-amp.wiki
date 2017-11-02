@@ -19,16 +19,16 @@
 
 ## To customize template
 
-You can freely cutomize the template(.ejs) and style(.css).  Please edit template files included in the `/amp-template/` . Also , template directory can change in the `_config.yml`. 
+You can freely cutomize the template(ejs or pug) and style(css or stylus or sass).  Please edit template files included in the `/amp-template/` . Also , template directory can change in the `_config.yml`. 
 
 ``` yaml
 generator_amp:
   templateDir: amp-template                  # Please customize template files included this folder .
-  cssFilePath: sample/sample-amp.css         #(optional) Location of css file to use
-  templateFilePath: sample/sample-amp.ejs    #(optional) Location of ejs template file to use
+  cssFilePath: sample/sample-amp.css         #(optional) Location of css or stylus or sass file to use
+  templateFilePath: sample/sample-amp.ejs    #(optional) Location of ejs or pug template file to use
 ```
 
-`amp-template/sample-amp.ejs` and `amp-template/sample-amp.css` is a very simple template , so please customize it as you like . To generate css , please see [wiki - How to customize css file ?](https://github.com/tea3/hexo-generator-amp/wiki/How-to-customize-css-of-sample-AMP-template-%3F)
+`amp-template/sample-amp.ejs` and `amp-template/sample-amp.css` is a very simple template , so please customize it as you like . To customize template , please see [wiki - How to customize css file ?](https://github.com/tea3/hexo-generator-amp/wiki/How-to-customize-css-of-sample-AMP-template-%3F)
 
  If you have a cool design template please let [me](https://github.com/tea3/hexo-generator-amp/issues) know. I would like to introduce your template in this chapter.
 
