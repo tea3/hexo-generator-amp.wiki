@@ -25,33 +25,11 @@ To customize the CSS of the sample AMP template, please follow the steps below.
 
 2. To customoize `sample-amp.css` , please edit `/amp-template/style/amp-style.styl` and other file (`/amp-template/style/**.styl`).
 
-3. Please install gulp
+3. Please change the `_config.xml`
 
-    ```
-    $ npm install gulp -g
-    $ npm install gulp glob nib gulp-stylus gulp-plumber gulp-notify gulp-rename --save-dev
-    ```
+Plugin support Stylus and Sass. So , please change the `cssFilePath` option.
 
-4. Please generate the `gulpfile.js` and copy [this program](https://github.com/tea3/hexo-generator-amp/tree/master/template/style/gulpfile.js).
-
-    ```
-    your-hexo-blog
-     ├ amp-template/
-       ├ sample/
-       └ style/
-          ├ amp-style.styl
-          └ ...
-     ├ node_modules/
-     ├ scanfolds/
-     ├ source/
-     ├ themes/
-     ├ _config.yml
-     ├ package.json
-     └ gulpfile.js  (Newly created file)
-    ```
-
-5. Please excute gulp. The `sample-amp.css` is generated.
-
-    ```
-    $ gulp ampcss
-    ```
+```
+generator_amp:
+  cssFilePath: sample/amp-style.styl         #(optional) Location of Stylus or Sass file to use
+```
