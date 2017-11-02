@@ -25,7 +25,7 @@ To customize the CSS of the sample AMP template, please follow the steps below.
 
 2. To customoize style , please edit `/amp-template/style/amp-style.styl` and other file (`/amp-template/style/**.styl`).
 
-3. Please change the `_config.xml`
+3. Please edit the `_config.xml`
 
     Plugin support Stylus and Sass. So , please change the `cssFilePath` option.
 
