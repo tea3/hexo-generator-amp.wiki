@@ -23,7 +23,7 @@ To customize the CSS of the sample AMP template, please follow the steps below.
      └ package.json
     ```
 
-2. To customoize `sample-amp.css` , please edit `/amp-template/style/amp-style.styl` and other file (`/amp-template/style/**.styl`).
+2. To customoize style , please edit `/amp-template/style/amp-style.styl` and other file (`/amp-template/style/**.styl`).
 
 3. Please change the `_config.xml`
 
