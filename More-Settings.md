@@ -2,7 +2,7 @@
 
 
 - [To customize template](#to-customize-template)
-- [Options](#to-customize-template)
+- [Options](#options)
 
     1. [Google Adsense Option](#1-google-adsense-option)
     2. [Template Option](#2-template-option)
