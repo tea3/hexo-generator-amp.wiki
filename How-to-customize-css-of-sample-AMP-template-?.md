@@ -31,5 +31,5 @@ To customize the CSS of the sample AMP template, please follow the steps below.
 
     ```
     generator_amp:
-      cssFilePath: sample/amp-style.styl         #(optional) Location of Stylus or Sass file to use
+      cssFilePath: style/amp-style.styl         #(optional) Location of Stylus or Sass file to use
     ```
