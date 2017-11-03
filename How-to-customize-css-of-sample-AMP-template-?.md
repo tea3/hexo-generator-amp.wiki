@@ -33,3 +33,10 @@ To customize the CSS of the sample AMP template, please follow the steps below.
     generator_amp:
       cssFilePath: style/amp-style.styl         #(optional) Location of Stylus or Sass file to use
     ```
+
+4. Run server
+
+    ```
+    $ hexo clean
+    $ hexo server
+    ```
