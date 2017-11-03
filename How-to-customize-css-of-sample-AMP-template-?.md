@@ -27,7 +27,7 @@ To customize the CSS of the sample AMP template, please follow the steps below.
 
 3. Please edit the `_config.xml`
 
-    Plugin support Stylus and Sass. So , please change the `cssFilePath` option.
+    Plugin support [Stylus](http://stylus-lang.com/) and [Sass](http://sass-lang.com/). So , please change the `cssFilePath` option.
 
     ```
     generator_amp:
