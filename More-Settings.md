@@ -19,7 +19,7 @@
 
 ## To customize template
 
-You can freely cutomize the template(ejs or pug) and style(css or stylus or sass).  Please edit template files included in the `/amp-template/` . Also , template directory can change in the `_config.yml`. 
+You can freely cutomize the template([ejs](http://ejs.co/) or [pug](https://pugjs.org/)) and style(CSS or [Stylus](http://stylus-lang.com/) or [Sass](http://sass-lang.com/)).  Please edit template files included in the `/amp-template/` . Also , template directory can change in the `_config.yml`. 
 
 ``` yaml
 generator_amp:
@@ -227,8 +227,8 @@ This option is the image path used in `<amp-iframe>`'s placeholder. Please see [
 
 | option | description |
 | :---: | :--- |
-|cssFilePath|File path of a your css file for AMP. (e.g. ./sample-amp.css) [It is a validation error if the author stylesheet is larger than 50,000 bytes.](https://github.com/ampproject/amphtml/blob/master/spec/amp-html-format.md#maximum-size)|
-|templateFilePath|File path of a your template file for AMP. (e.g. ./sample-amp.ejs)|
+|cssFilePath|File path of a your CSS or [Stylus](http://stylus-lang.com/) or [Sass](http://sass-lang.com/) file for AMP. (e.g. ./sample-amp.css) [It is a validation error if the author stylesheet is larger than 50,000 bytes.](https://github.com/ampproject/amphtml/blob/master/spec/amp-html-format.md#maximum-size)|
+|templateFilePath|File path of a your template file ([ejs](http://ejs.co/) or [pug](https://pugjs.org/)) for AMP. (e.g. ./sample-amp.ejs)|
 
 #### generateAmpPath
 
