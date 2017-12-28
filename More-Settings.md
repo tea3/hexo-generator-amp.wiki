@@ -399,6 +399,7 @@ Supports the following external services.
 - [Vimeo (amp-vimeo)](https://www.ampproject.org/docs/reference/components/amp-vimeo)
 - [Instagram (amp-instagram)](https://www.ampproject.org/ja/docs/reference/components/amp-instagram) for [hexo-tag-instagram](https://github.com/tea3/hexo-tag-instagram)
 - [Google Adsense (amp-ad)](https://www.ampproject.org/docs/reference/components/amp-ad)
+- [Valuecommerce (amp-ad)](https://www.valuecommerce.ne.jp/) 
 - [Sound Cloud (amp-soundcloud)](https://www.ampproject.org/docs/reference/components/amp-soundcloud) for [hexo-tag-soundcloud](https://github.com/tea3/hexo-tag-soundcloud)
 
 In addition to the above, the embedded `<iframe>` tag is converted to [amp-iframe](https://www.ampproject.org/docs/guides/iframes) tag.
