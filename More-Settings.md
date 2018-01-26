@@ -16,6 +16,10 @@
 - [Front-matter option](#front-matter-option)
 - [Supports external services](#supports-external-services)
 
+## Thank you for introduce
+
+- [hexo启用amp - 李阳博客](https://liyang.pro/hexo-enable-amp/)
+
 
 ## To customize template
 
