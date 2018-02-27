@@ -103,6 +103,7 @@ generator_amp:
   #      mail_url: https://your-mail-form/
   #      twitter_id: xxx
   #      facebook_id: xxx
+  #      youtube_channel: xxx
   #      instagram_id: xxx
   #      github_id: xxxx
   
