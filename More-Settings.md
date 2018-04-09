@@ -243,6 +243,8 @@ If you want to change the path of generate amp files , please set the this optio
 | :---: | :--- |
 |**generateAmpPath**| path of generate amp (default:`./your-posts-parmalink/amp/index.html`) |
 
+To use abbrlink , Please read the following link ?
+https://github.com/tea3/hexo-generator-amp/pull/36#issuecomment-370333275
 
 #### theme.menu
 
